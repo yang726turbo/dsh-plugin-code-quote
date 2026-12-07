@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Code quote to conversation",
+    "description": "With a file open in the right-Sidebar preview, select some text or code, right-click, and pick \"Add to conversation\": the selection is quoted into the composer. In the message it renders as a card whose title is the file name and line range; clicking the title opens that file in the right Sidebar at the range's first line. The quote carries only the selected text (truncated beyond 12000 characters) and reads no other file or network resource. Turning the plugin off removes the menu item and the card rendering (already-sent quotes remain ordinary quoted text)."
+  }
+}

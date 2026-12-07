@@ -1,0 +1,54 @@
+{
+  "name": "dsh-plugin-code-quote",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "DSH plugin (DeepSeek Harness): select text in a right-Sidebar document preview, right-click, and quote it into the conversation as a card that shows the file name and line range and jumps back to that file when clicked.",
+  "keywords": [
+    "dsh",
+    "deepseek",
+    "deepseek-harness",
+    "harness",
+    "dsh-plugin",
+    "plugin",
+    "quote",
+    "reference",
+    "code",
+    "document preview"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yang726turbo/dsh-plugin-code-quote.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
